@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to print sum of input and reversed number
+#include<stdio.h>
 int main () {
 
     int n;

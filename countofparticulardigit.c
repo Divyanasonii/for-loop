@@ -1,3 +1,4 @@
+//WAP to print count of a particular digit
 #include<stdio.h>
 int main () {
     int n, digit , rem, count = 0;

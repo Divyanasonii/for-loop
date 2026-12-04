@@ -1,4 +1,5 @@
-#include <stdio.h>
+//display gp - 100 97 94....upto positive terms
+#include<stdio.h>
 int main () {
      
     int n;

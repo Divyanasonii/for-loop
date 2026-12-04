@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to print sum of even digitss
+#include<stdio.h>
 int main () {
     int n;
     printf("enter no : ");

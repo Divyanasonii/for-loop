@@ -1,3 +1,4 @@
+//WAP to check whether the given number is an armstrong number or not
 #include <stdio.h>
 int main () {
     int n, original, rem, sum = 0;

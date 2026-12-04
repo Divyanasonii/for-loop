@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to check whether a given number is palindrome or not
+#include<stdio.h>
 int main () {
     int n, original, rev = 0, rem;
 

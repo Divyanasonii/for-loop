@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to print sum of 1 to n number
+#include<stdio.h>
 int main () {
 
 	int n, i;

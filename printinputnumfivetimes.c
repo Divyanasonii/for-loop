@@ -1,3 +1,4 @@
+//WAP to print a number five times
 #include<stdio.h>
 int main () {
 

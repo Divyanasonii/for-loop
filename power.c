@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to find the power of a given number
+#include<stdio.h>
 int main () {
     int a;
     printf("enter base = ");

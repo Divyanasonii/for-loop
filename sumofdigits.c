@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to print sum of digits
+#include<stdio.h>
 int main () {
 
     int n;

@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to replace zeroes with ones 
+#include<stdio.h>
 int main () {
     int n, digit, result = 0,place = 1;
 

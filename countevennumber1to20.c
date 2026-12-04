@@ -1,3 +1,4 @@
+//WAP to count even number from 1 to 20
 #include <stdio.h>
 int main () {
 

@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to reverse a number
+#include<stdio.h>
 int main () {
 
     int n;

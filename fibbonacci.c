@@ -1,4 +1,7 @@
-#include <stdio.h>
+//WAP to print a particular fibonacci number
+#include <stdio.h>    //same code but just put printf inside the loop so 
+                       //it shows the factorial of each number rather than
+                    //printing the only last one
 int main () {
     int n;
     printf("enter no : ");

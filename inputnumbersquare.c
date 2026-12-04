@@ -1,3 +1,4 @@
+//WAP to print square of a given number 
 #include<stdio.h>
 int main () {
 

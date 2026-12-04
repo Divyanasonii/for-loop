@@ -1,3 +1,4 @@
+//WAP to count number of digits
 #include<stdio.h>
 int main () {
 

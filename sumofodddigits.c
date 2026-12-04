@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to print sum of odd digits in a given number
+#include<stdio.h>
 int main () {
     int n;
     printf("enter no : ");

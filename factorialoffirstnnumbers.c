@@ -1,3 +1,4 @@
+//WAP to print factorial of first n numbers
 #include <stdio.h>    //same code but just put printf inside the loop so 
                        //it shows the factorial of each number rather than
                     //printing the only last one

@@ -1,4 +1,5 @@
-#include <stdio.h>
+//WAP to find the first and last digit of the number then print its sum
+#include<stdio.h>
 int main () {
     int n, first, last, sum;
 
